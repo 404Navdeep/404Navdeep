@@ -7,9 +7,9 @@
 ### Check out my website at https://navdeep.tech and mail me at 404navdeep@gmail.com
 
 
-the last repo i worked on was 404Navdeep/cheddar and my last commit was [649f268](https://github.com/404Navdeep/cheddar/commit/649f268ad1d1e8babf24f4329de41f026003f4d7) \
+the last repo i worked on was 404Navdeep/ssh-chat and my last commit was [6f722f0](https://github.com/404Navdeep/ssh-chat/commit/6f722f0bf8f9eaad028b2ac471c81ea645779551) \
 \
-yesterday, i spent 22min coding! \
+yesterday, i spent 2h28 coding! \
 \
 random stats (all time data): \
 \
@@ -19,9 +19,9 @@ random stats (all time data): \
 ↳ TypeScript [███████░░░░░░░░░░░░░] 48h
 ↳ HTML       [████░░░░░░░░░░░░░░░░] 30h
 ↳ Other      [███░░░░░░░░░░░░░░░░░] 21h
+↳ Go         [███░░░░░░░░░░░░░░░░░] 19h
 ↳ Markdown   [███░░░░░░░░░░░░░░░░░] 19h
 ↳ JSON       [███░░░░░░░░░░░░░░░░░] 18h
-↳ Go         [██░░░░░░░░░░░░░░░░░░] 17h
 ↳ Shell      [██░░░░░░░░░░░░░░░░░░] 14h
 ↳ CSS        [██░░░░░░░░░░░░░░░░░░] 11h
 ↳ Python     [█░░░░░░░░░░░░░░░░░░░] 7h
@@ -47,4 +47,4 @@ random stats (all time data): \
 
 
 
-_this was updated on 02 Dec 2026 at 15:21 IST / 09:51 UTC_ [![Update README.md!!](https://github.com/404Navdeep/404Navdeep/actions/workflows/update-readme.yml/badge.svg?branch=main)](https://github.com/404Navdeep/404Navdeep/actions/workflows/update-readme.yml)
+_this was updated on 03 Dec 2026 at 19:43 IST / 14:13 UTC_ [![Update README.md!!](https://github.com/404Navdeep/404Navdeep/actions/workflows/update-readme.yml/badge.svg?branch=main)](https://github.com/404Navdeep/404Navdeep/actions/workflows/update-readme.yml)
