@@ -9,7 +9,7 @@
 
 the last repo i worked on was 404Navdeep/ssh-chat and my last commit was [6f722f0](https://github.com/404Navdeep/ssh-chat/commit/6f722f0bf8f9eaad028b2ac471c81ea645779551) \
 \
-yesterday, i spent 0s coding! \
+yesterday, i spent 25min coding! \
 \
 random stats (all time data): \
 \
@@ -18,9 +18,9 @@ random stats (all time data): \
 ↳ JavaScript [████████████████████] 141h
 ↳ TypeScript [███████░░░░░░░░░░░░░] 48h
 ↳ HTML       [████░░░░░░░░░░░░░░░░] 30h
-↳ Other      [███░░░░░░░░░░░░░░░░░] 21h
-↳ Go         [███░░░░░░░░░░░░░░░░░] 19h
+↳ Other      [███░░░░░░░░░░░░░░░░░] 22h
 ↳ Markdown   [███░░░░░░░░░░░░░░░░░] 19h
+↳ Go         [███░░░░░░░░░░░░░░░░░] 19h
 ↳ JSON       [███░░░░░░░░░░░░░░░░░] 18h
 ↳ Shell      [██░░░░░░░░░░░░░░░░░░] 14h
 ↳ CSS        [██░░░░░░░░░░░░░░░░░░] 11h
@@ -47,4 +47,4 @@ random stats (all time data): \
 
 
 
-_this was updated on 04 Dec 2026 at 14:55 IST / 09:25 UTC_ [![Update README.md!!](https://github.com/404Navdeep/404Navdeep/actions/workflows/update-readme.yml/badge.svg?branch=main)](https://github.com/404Navdeep/404Navdeep/actions/workflows/update-readme.yml)
+_this was updated on 04 Dec 2026 at 01:38 IST / 20:08 UTC_ [![Update README.md!!](https://github.com/404Navdeep/404Navdeep/actions/workflows/update-readme.yml/badge.svg?branch=main)](https://github.com/404Navdeep/404Navdeep/actions/workflows/update-readme.yml)
