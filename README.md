@@ -9,7 +9,7 @@
 
 the last repo i worked on was 404Navdeep/cheddar and my last commit was [de86928](https://github.com/404Navdeep/cheddar/commit/de8692876dff42aff73ecd18af43d10571c5ff1d) \
 \
-yesterday, i spent 1h07 coding! \
+yesterday, i spent 6h13 coding! \
 \
 random stats (all time data): \
 \
@@ -18,13 +18,13 @@ random stats (all time data): \
 ↳ JavaScript [████████████████████] 141h
 ↳ TypeScript [███████░░░░░░░░░░░░░] 48h
 ↳ HTML       [████░░░░░░░░░░░░░░░░] 30h
-↳ Other      [███░░░░░░░░░░░░░░░░░] 23h
-↳ Markdown   [███░░░░░░░░░░░░░░░░░] 19h
+↳ Other      [███░░░░░░░░░░░░░░░░░] 24h
+↳ Markdown   [███░░░░░░░░░░░░░░░░░] 20h
 ↳ Go         [███░░░░░░░░░░░░░░░░░] 19h
 ↳ JSON       [███░░░░░░░░░░░░░░░░░] 18h
 ↳ Shell      [██░░░░░░░░░░░░░░░░░░] 14h
 ↳ CSS        [██░░░░░░░░░░░░░░░░░░] 11h
-↳ Python     [█░░░░░░░░░░░░░░░░░░░] 7h
+↳ Python     [█░░░░░░░░░░░░░░░░░░░] 8h
 ```
 -°-
 
@@ -47,4 +47,4 @@ random stats (all time data): \
 
 
 
-_this was updated on 09 Dec 2026 at 14:18 IST / 08:48 UTC_ [![Update README.md!!](https://github.com/404Navdeep/404Navdeep/actions/workflows/update-readme.yml/badge.svg?branch=main)](https://github.com/404Navdeep/404Navdeep/actions/workflows/update-readme.yml)
+_this was updated on 10 Dec 2026 at 07:30 IST / 02:00 UTC_ [![Update README.md!!](https://github.com/404Navdeep/404Navdeep/actions/workflows/update-readme.yml/badge.svg?branch=main)](https://github.com/404Navdeep/404Navdeep/actions/workflows/update-readme.yml)
