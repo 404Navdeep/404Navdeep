@@ -15,11 +15,11 @@ random stats (all time data): \
 \
 -°-
 ```
-↳ JavaScript [████████████████████] 143h
+↳ JavaScript [████████████████████] 144h
 ↳ TypeScript [███████░░░░░░░░░░░░░] 49h
 ↳ HTML       [████░░░░░░░░░░░░░░░░] 30h
-↳ Other      [███░░░░░░░░░░░░░░░░░] 25h
-↳ Markdown   [███░░░░░░░░░░░░░░░░░] 21h
+↳ Other      [████░░░░░░░░░░░░░░░░] 26h
+↳ Markdown   [███░░░░░░░░░░░░░░░░░] 22h
 ↳ Go         [███░░░░░░░░░░░░░░░░░] 19h
 ↳ JSON       [███░░░░░░░░░░░░░░░░░] 19h
 ↳ Shell      [██░░░░░░░░░░░░░░░░░░] 14h
@@ -47,4 +47,4 @@ random stats (all time data): \
 
 
 
-_this was updated on 23 Dec 2026 at 18:25 IST / 12:55 UTC_ [![Update README.md!!](https://github.com/404Navdeep/404Navdeep/actions/workflows/update-readme.yml/badge.svg?branch=main)](https://github.com/404Navdeep/404Navdeep/actions/workflows/update-readme.yml)
+_this was updated on 23 Dec 2026 at 03:57 IST / 22:27 UTC_ [![Update README.md!!](https://github.com/404Navdeep/404Navdeep/actions/workflows/update-readme.yml/badge.svg?branch=main)](https://github.com/404Navdeep/404Navdeep/actions/workflows/update-readme.yml)
